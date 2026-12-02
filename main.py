@@ -17,7 +17,7 @@ COUNT = int(os.getenv("VIDEO_COUNT", "4"))
 SPACING_MIN = int(os.getenv("SPACING_MIN", "150"))          # 2.5 hours
 START_DELAY_MIN = int(os.getenv("START_DELAY_MIN", "30"))
 DRY_RUN = os.getenv("DRY_RUN") == "1"                        # build videos, skip upload
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")        # check the current name in Google AI Studio
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")        # check the current name in Google AI Studio
 VOICE = os.getenv("TTS_VOICE", "hi-IN-MadhurNeural")
 CHANNEL = os.getenv("CHANNEL_NAME", "")
 FEEDS = [f.strip() for f in os.getenv("FEEDS", ",".join([
