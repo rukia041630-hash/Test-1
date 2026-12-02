@@ -1,0 +1,2 @@
+[functions.generate-workflow]
+verify_jwt = true
